@@ -1,0 +1,15 @@
+[Unit]
+Description=PUBG Donat Bot
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/opt/us_servesbot
+Environment=BOT_TOKEN=
+Environment=ADMIN_IDS=
+ExecStart=/usr/bin/python3 /opt/us_servesbot/pubg_donat_bot.py
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
